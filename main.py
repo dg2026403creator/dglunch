@@ -1,3 +1,3 @@
 import streamlit as st
-st.title('동원의 첫 웹앱!👹')
-st.write('안녕하세요.🛴')
+st.title('안녕하세요👹')
+st.write('저는 조재호입니다.🛴')
